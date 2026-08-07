@@ -1,0 +1,96 @@
+# 1. Virtual Environment
+
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# 2. System and Editor Files
+
+.DS_Store          # macOS
+Thumbs.db          # Windows
+.vscode/           # Personal VS Code settings
+.idea/             # PyCharm settings
+*.swp              # Temporary files created by Linux editors
+*~
+
+# 3. Python Files (Very Important)
+
+**pycache**/       # Python cache directory
+*.py[cod]          # Compiled Python files (.pyc, .pyo, .pyd)
+*$py.class         # Java/Python class files
+*.so               # C library files
+.Python
+
+# 4. Data and Models (Large Files)
+
+data/raw/          # Raw PDF files (large files)
+data/processed/    # Processed data files
+models/            # Downloaded AI models (large files)
+offline_packages/  # Offline packages
+
+# 5. Environment and Security Files
+
+.env               # Contains passwords and API keys
+.env.local
+*.key
+
+# 6. Logs and Databases
+
+*.log
+*.sqlite
+*.db
+
+# 7. Testing and Coverage
+
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+
+# 8. Build Tools
+
+dist/
+build/
+*.egg-info/
+
+# 9. Images and Media (Added for Project Cleanup)
+
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.pdf
+
+# 10. Other Unnecessary Files
+
+.ipynb_checkpoints/ # Jupyter Notebook cache files
+
+models/clip-vit-base-patch32/pytorch_model.bin
+
+models/
+venv/
+
+# Python Cache
+
+**/**pycache**/
+*.pyc
+
+# Local Data and Temporary Outputs
+
+data/ai_extracted_output/
+data/processed/*.json*
+*data/processed/*.npy
+
+# Virtual Environment
+
+venv/
+.venv/
+
+# Generated Vector Stores
+
+data/processed/
+data/vector_store/
+data/prototype_test_vector_store/
